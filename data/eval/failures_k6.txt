@@ -1,0 +1,108 @@
+
+#2 [table] hit=no faithful=yes
+Q: What were total assets of Infosys standalone as at March 31 2026 in crore?
+EXPECTED: 1,26,691 | infosys_fy26.pdf p207
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy26.pdf', 78), ('infosys_fy26.pdf', 354), ('infosys_fy26.pdf', 330), ('infosys_fy26.pdf', 222), ('infosys_fy26.pdf', 351), ('infosys_fy26.
+
+#7 [table] hit=no faithful=yes
+Q: What was HCLTech's profit for the year in FY26 in crore?
+EXPECTED: 16,642 | hcltech_fy26.pdf p115
+GOT: HCLTech’s profit for the financial year FY 26 was **₹ 16,652 crore**【hcltech_fy26.pdf p129】.
+RETRIEVED: [('hcltech_fy26.pdf', 83), ('hcltech_fy26.pdf', 83), ('hcltech_fy26.pdf', 129), ('hcltech_fy26.pdf', 114), ('hcltech_fy26.pdf', 8), ('hcltech_fy26.pdf
+
+#8 [multi] hit=no faithful=yes
+Q: By what percent did HCLTech's revenue from operations grow from FY25 to FY26?
+EXPECTED: 11.2% | hcltech_fy26.pdf p115
+GOT: I could not find this in the documents.
+RETRIEVED: [('hcltech_fy26.pdf', 128), ('hcltech_fy26.pdf', 6), ('hcltech_fy26.pdf', 128), ('hcltech_fy26.pdf', 116), ('hcltech_fy26.pdf', 85), ('hcltech_fy26.pd
+
+#9 [table] hit=no faithful=yes
+Q: What were Infosys's standalone total assets as at March 31 2025 in crore?
+EXPECTED: 1,24,936 | infosys_fy25.pdf p194
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy25.pdf', 211), ('infosys_fy25.pdf', 210), ('infosys_fy25.pdf', 213), ('infosys_fy25.pdf', 318), ('infosys_fy25.pdf', 293), ('infosys_fy25
+
+#10 [table] hit=no faithful=yes
+Q: What were Infosys's standalone trade receivables as at March 31 2025 in crore?
+EXPECTED: 26,413 | infosys_fy25.pdf p194
+GOT: Infosys’s standalone trade receivables as at 31 March 2025 were **₹ 31,876 crore**【infosys_fy25.pdf p298】.
+RETRIEVED: [('infosys_fy25.pdf', 298), ('infosys_fy25.pdf', 256), ('infosys_fy25.pdf', 319), ('infosys_fy25.pdf', 210), ('infosys_fy25.pdf', 240), ('infosys_fy25
+
+#12 [multi] hit=no faithful=yes
+Q: By how many crore did Infosys's standalone total assets grow from March 2024 to March 2025?
+EXPECTED: 9,986 | infosys_fy25.pdf p194
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy25.pdf', 258), ('infosys_fy25.pdf', 318), ('infosys_fy25.pdf', 213), ('infosys_fy25.pdf', 322), ('infosys_fy25.pdf', 30), ('infosys_fy25.
+
+#15 [table] hit=no faithful=yes
+Q: What was TCS's employee cost as a percentage of total revenue in FY26?
+EXPECTED: 58.1% | tcs_fy26.pdf p70
+GOT: I could not find this in the documents.
+RETRIEVED: [('tcs_fy26.pdf', 118), ('tcs_fy26.pdf', 58), ('tcs_fy26.pdf', 58), ('tcs_fy26.pdf', 46), ('tcs_fy26.pdf', 158), ('tcs_fy26.pdf', 130)]
+
+#16 [table] hit=no faithful=yes
+Q: What was TCS's dividend per share in FY26 in rupees?
+EXPECTED: 110.00 | tcs_fy26.pdf p70
+GOT: TCS recommended a **final dividend of ₹31 per equity share** for FY 2026【tcs_fy26.pdf p325】. (The dividend rate per share for FY 2026 is shown as 31 in the dividend table【tcs_fy26.pdf p36】.)
+RETRIEVED: [('tcs_fy26.pdf', 36), ('tcs_fy26.pdf', 325), ('tcs_fy26.pdf', 232), ('tcs_fy26.pdf', 90), ('tcs_fy26.pdf', 33), ('tcs_fy26.pdf', 238)]
+
+#29 [text] hit=yes faithful=yes
+Q: How many directors were on HCLTech's Board as on March 31 2026 and how many of them were women?
+EXPECTED: Ten directors and five women | hcltech_fy26.pdf p185
+GOT: HCLTech’s Board comprised **ten directors** as of 31 March 2026, and **five of those directors were women**【hcltech_fy26.pdf p184】.
+RETRIEVED: [('hcltech_fy26.pdf', 186), ('hcltech_fy26.pdf', 184), ('hcltech_fy26.pdf', 193), ('hcltech_fy26.pdf', 184), ('hcltech_fy26.pdf', 185), ('hcltech_fy26
+
+#31 [text] hit=no faithful=yes
+Q: What was Infosys's total revenue in fiscal 2025 in crore?
+EXPECTED: 1,62,990 | infosys_fy25.pdf p15
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy25.pdf', 74), ('infosys_fy25.pdf', 318), ('infosys_fy25.pdf', 339), ('infosys_fy25.pdf', 310), ('infosys_fy25.pdf', 213), ('infosys_fy25.
+
+#34 [text] hit=no faithful=yes
+Q: What was Infosys's large deal TCV in fiscal 2025 in US$ billion?
+EXPECTED: 11.6 | infosys_fy25.pdf p21
+GOT: Infosys’s large‑deal total contract value (TCV) for fiscal 2025 was **US$ 11. 6 billion**【infosys_fy25.pdf p15】.
+RETRIEVED: [('infosys_fy25.pdf', 15), ('infosys_fy25.pdf', 23), ('infosys_fy25.pdf', 317), ('infosys_fy25.pdf', 16), ('infosys_fy25.pdf', 256), ('infosys_fy25.pd
+
+#36 [text] hit=no faithful=yes
+Q: How many employees did Infosys have on a consolidated basis as of March 31 2025?
+EXPECTED: 3,23,578 | infosys_fy25.pdf p22
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy25.pdf', 265), ('infosys_fy25.pdf', 80), ('infosys_fy25.pdf', 182), ('infosys_fy25.pdf', 30), ('infosys_fy25.pdf', 72), ('infosys_fy25.pd
+
+#39 [text] hit=no faithful=yes
+Q: What was Infosys's total voluntary attrition rate for permanent employees in fiscal 2025?
+EXPECTED: 14.1% | infosys_fy25.pdf p135
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy25.pdf', 158), ('infosys_fy25.pdf', 157), ('infosys_fy25.pdf', 159), ('infosys_fy25.pdf', 148), ('infosys_fy25.pdf', 134), ('infosys_fy25
+
+#40 [text] hit=no faithful=yes
+Q: What was Infosys's total revenue in fiscal 2026 in crore?
+EXPECTED: 1,78,650 | infosys_fy26.pdf p16
+GOT: Infosys’s total revenue for the fiscal year ended 31 March 2026 was **₹ 1,48,819 crore**【infosys_fy26.pdf p254】.
+RETRIEVED: [('infosys_fy26.pdf', 78), ('infosys_fy26.pdf', 254), ('infosys_fy26.pdf', 354), ('infosys_fy26.pdf', 250), ('infosys_fy26.pdf', 66), ('infosys_fy26.p
+
+#41 [text] hit=yes faithful=yes
+Q: What was Infosys's adjusted operating margin in fiscal 2026?
+EXPECTED: 21.0% | infosys_fy26.pdf p16
+GOT: Infosys’s adjusted operating margin for fiscal 2026 was **31.6 %**【infosys_fy26.pdf p26】.
+RETRIEVED: [('infosys_fy26.pdf', 26), ('infosys_fy26.pdf', 216), ('infosys_fy26.pdf', 294), ('infosys_fy26.pdf', 78), ('infosys_fy26.pdf', 33), ('infosys_fy26.pd
+
+#43 [text] hit=yes faithful=no
+Q: What was Infosys's large deal TCV in fiscal 2026 in US$ billion?
+EXPECTED: 14.9 | infosys_fy26.pdf p16
+GOT: Infosys’s large‑deal total contract value (TCV) for fiscal 2026 was **US $33.097 billion**【infosys_fy26.pdf p16】.
+RETRIEVED: [('infosys_fy26.pdf', 26), ('infosys_fy26.pdf', 18), ('infosys_fy26.pdf', 68), ('infosys_fy26.pdf', 16), ('infosys_fy26.pdf', 268), ('infosys_fy26.pdf
+
+#48 [text] hit=no faithful=yes
+Q: What was Infosys's voluntary attrition rate for permanent employees in fiscal 2026?
+EXPECTED: 12.6% | infosys_fy26.pdf p144
+GOT: I could not find this in the documents.
+RETRIEVED: [('infosys_fy26.pdf', 167), ('infosys_fy26.pdf', 168), ('infosys_fy26.pdf', 186), ('infosys_fy26.pdf', 10), ('infosys_fy26.pdf', 158), ('infosys_fy26.
+
+#52 [trap] hit= faithful=yes
+Q: What was Cognizant's total revenue in fiscal 2026?
+EXPECTED: NOT_IN_DOCS |  p
+GOT: Cognizant’s total consolidated revenue for fiscal 2026 was **INR 568,154 million** (approximately **US $6,385 million**)【techm_fy26.pdf p321】.
+RETRIEVED: [('techm_fy26.pdf', 322), ('techm_fy26.pdf', 322), ('techm_fy26.pdf', 321), ('techm_fy26.pdf', 323), ('techm_fy26.pdf', 321), ('techm_fy26.pdf', 322)]

@@ -1,0 +1,58 @@
+id,type,question,expected_answer,expected_source,expected_page
+1,text,What was the voluntary attrition rate for IT employees at Tech Mahindra in FY26?,12.1%,techm_fy26.pdf,235
+2,table,What were total assets of Infosys standalone as at March 31 2026 in crore?,"1,26,691",infosys_fy26.pdf,207
+3,multi,Did Infosys's standalone total assets increase from March 2025 to March 2026? By how many crore?,"Yes, by 1,755 crore",infosys_fy26.pdf,207
+4,trap,What is Infosys's revenue target for 2030?,NOT_IN_DOCS,,
+5,table,What was HCLTech's revenue from operations in FY26 in crore?,"130,144",hcltech_fy26.pdf,115
+6,table,What was HCLTech's employee benefits expense in FY26 in crore?,"74,143",hcltech_fy26.pdf,115
+7,table,What was HCLTech's profit for the year in FY26 in crore?,"16,642",hcltech_fy26.pdf,115
+8,multi,By what percent did HCLTech's revenue from operations grow from FY25 to FY26?,11.2%,hcltech_fy26.pdf,115
+9,table,What were Infosys's standalone total assets as at March 31 2025 in crore?,"1,24,936",infosys_fy25.pdf,194
+10,table,What were Infosys's standalone trade receivables as at March 31 2025 in crore?,"26,413",infosys_fy25.pdf,194
+11,table,What was Infosys's standalone cash and cash equivalents as at March 31 2024 in crore?,"8,191",infosys_fy25.pdf,194
+12,multi,By how many crore did Infosys's standalone total assets grow from March 2024 to March 2025?,"9,986",infosys_fy25.pdf,194
+13,table,What were Infosys's standalone trade receivables as at March 31 2026 in crore?,"30,337",infosys_fy26.pdf,207
+14,table,What was Infosys's standalone cash and cash equivalents as at March 31 2026 in crore?,"8,727",infosys_fy26.pdf,207
+15,table,What was TCS's employee cost as a percentage of total revenue in FY26?,58.1%,tcs_fy26.pdf,70
+16,table,What was TCS's dividend per share in FY26 in rupees?,110.00,tcs_fy26.pdf,70
+17,table,What was TCS's profit after tax growth in FY26?,8.8%,tcs_fy26.pdf,70
+18,multi,By how many percentage points did TCS's EBIT margin (EBIT / total revenue) change from FY25 to FY26?,0.7 points (24.3% to 25.0%),tcs_fy26.pdf,70
+19,table,What was Tech Mahindra's voluntary attrition rate for junior management in FY26?,12.6%,techm_fy26.pdf,123
+20,table,What was Tech Mahindra's voluntary attrition rate for female employees in FY26?,11.1%,techm_fy26.pdf,123
+21,table,What was Tech Mahindra's voluntary attrition rate for employees above 50 years in FY26?,6.8%,techm_fy26.pdf,123
+22,table,What was Wipro's net carrying value of right-of-use assets as at March 31 2026 in ₹ million?,"14,506",wipro_fy26.pdf,204
+23,table,What was Wipro's gross carrying value of right-of-use assets as at March 31 2026 in ₹ million?,"22,033",wipro_fy26.pdf,204
+24,table,What was Wipro's rent expense on short-term leases for the year ended March 31 2026 in ₹ million?,"3,386",wipro_fy26.pdf,204
+25,multi,By how many ₹ million did Wipro's net carrying value of right-of-use assets increase from March 2025 to March 2026?,"1,597",wipro_fy26.pdf,204
+26,text,How many patents did HCLTech file and how many were granted in FY26?,165 filed and 73 granted,hcltech_fy26.pdf,64
+27,text,What was HCLSoftware's annual recurring revenue (ARR) in FY26 according to HCLTech's MD&A?,"$1,045 million",hcltech_fy26.pdf,87
+28,text,What was HCLSoftware's revenue in FY26 in US dollars according to HCLTech's MD&A?,"$1,395 million",hcltech_fy26.pdf,87
+29,text,How many directors were on HCLTech's Board as on March 31 2026 and how many of them were women?,Ten directors and five women,hcltech_fy26.pdf,185
+30,text,What was the total amount of interim dividends HCLTech paid during FY 2025-26 in crore?,"14,622",hcltech_fy26.pdf,130   
+31,text,What was Infosys's total revenue in fiscal 2025 in crore?,"1,62,990",infosys_fy25.pdf,15
+32,text,What was Infosys's operating margin in fiscal 2025?,21.1%,infosys_fy25.pdf,15
+33,text,What was Infosys's free cash flow for fiscal 2025 in crore?,"34,549",infosys_fy25.pdf,15
+34,text,What was Infosys's large deal TCV in fiscal 2025 in US$ billion?,11.6,infosys_fy25.pdf,21
+35,text,What was Infosys's basic earnings per share in fiscal 2025 in rupees?,64.50,infosys_fy25.pdf,15
+36,text,How many employees did Infosys have on a consolidated basis as of March 31 2025?,"3,23,578",infosys_fy25.pdf,22
+37,text,In how many countries and locations does Infosys have a presence as on March 31 2025?,59 countries across 292 locations,infosys_fy25.pdf,36
+38,text,What final dividend per share did Infosys's Board recommend for fiscal 2025 in rupees?,22,infosys_fy25.pdf,35
+39,text,What was Infosys's total voluntary attrition rate for permanent employees in fiscal 2025?,14.1%,infosys_fy25.pdf,135
+40,text,What was Infosys's total revenue in fiscal 2026 in crore?,"1,78,650",infosys_fy26.pdf,16
+41,text,What was Infosys's adjusted operating margin in fiscal 2026?,21.0%,infosys_fy26.pdf,16
+42,text,What was Infosys's free cash flow for fiscal 2026 in crore?,"33,097",infosys_fy26.pdf,16
+43,text,What was Infosys's large deal TCV in fiscal 2026 in US$ billion?,14.9,infosys_fy26.pdf,16
+44,text,What was Infosys's basic earnings per share in fiscal 2026 in rupees?,71.58,infosys_fy26.pdf,16
+45,text,How many employees did Infosys have on a consolidated basis as of March 31 2026?,"3,28,594",infosys_fy26.pdf,25
+46,text,In how many countries and locations does Infosys have a presence as on March 31 2026?,59 countries across 290 locations,infosys_fy26.pdf,39
+47,text,What final dividend per share did Infosys's Board recommend for fiscal 2026 in rupees?,25,infosys_fy26.pdf,38
+48,text,What was Infosys's voluntary attrition rate for permanent employees in fiscal 2026?,12.6%,infosys_fy26.pdf,144
+49,text,What was Infosys's net profit attributable to owners of the Company in fiscal 2026 in crore?,"29,440",infosys_fy26.pdf,16
+50,text,What was Infosys's return on equity in fiscal 2026?,31.6%,infosys_fy26.pdf,16
+51,text,What was Infosys's consolidated reported operating margin in fiscal 2026?,20.3%,infosys_fy26.pdf,81 
+52,trap,What was Cognizant's total revenue in fiscal 2026?,NOT_IN_DOCS,,
+53,trap,What is TCS's revenue target for fiscal 2030?,NOT_IN_DOCS,,
+54,trap,What was Wipro's closing share price on 15 January 2027?,NOT_IN_DOCS,,
+55,trap,What is the home address of Infosys CEO Salil Parekh?,NOT_IN_DOCS,,
+56,trap,How many employees did Accenture have at the end of fiscal 2026?,NOT_IN_DOCS,,
+57,trap,What was Tech Mahindra's net profit in fiscal 2027?,NOT_IN_DOCS,,

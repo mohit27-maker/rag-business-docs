@@ -1,0 +1,6 @@
+data/raw/
+chroma_db/
+faiss_db_800/
+__pycache__/
+*.pyc
+.env

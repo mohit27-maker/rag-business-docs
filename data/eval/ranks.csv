@@ -1,0 +1,51 @@
+id,type,question,rank
+1,text,What was the voluntary attrition rate for IT employees at Tech Mahindra in FY26?,1
+2,table,What were total assets of Infosys standalone as at March 31 2026 in crore?,1
+3,multi,Did Infosys's standalone total assets increase from March 2025 to March 2026? By how many crore?,1
+5,table,What was HCLTech's revenue from operations in FY26 in crore?,1
+6,table,What was HCLTech's employee benefits expense in FY26 in crore?,9
+7,table,What was HCLTech's profit for the year in FY26 in crore?,2
+8,multi,By what percent did HCLTech's revenue from operations grow from FY25 to FY26?,2
+9,table,What were Infosys's standalone total assets as at March 31 2025 in crore?,3
+10,table,What were Infosys's standalone trade receivables as at March 31 2025 in crore?,999
+11,table,What was Infosys's standalone cash and cash equivalents as at March 31 2024 in crore?,2
+12,multi,By how many crore did Infosys's standalone total assets grow from March 2024 to March 2025?,14
+13,table,What were Infosys's standalone trade receivables as at March 31 2026 in crore?,19
+14,table,What was Infosys's standalone cash and cash equivalents as at March 31 2026 in crore?,2
+15,table,What was TCS's employee cost as a percentage of total revenue in FY26?,5
+16,table,What was TCS's dividend per share in FY26 in rupees?,11
+17,table,What was TCS's profit after tax growth in FY26?,8
+18,multi,By how many percentage points did TCS's EBIT margin (EBIT / total revenue) change from FY25 to FY26?,1
+19,table,What was Tech Mahindra's voluntary attrition rate for junior management in FY26?,13
+20,table,What was Tech Mahindra's voluntary attrition rate for female employees in FY26?,1
+21,table,What was Tech Mahindra's voluntary attrition rate for employees above 50 years in FY26?,10
+22,table,What was Wipro's net carrying value of right-of-use assets as at March 31 2026 in ₹ million?,17
+23,table,What was Wipro's gross carrying value of right-of-use assets as at March 31 2026 in ₹ million?,4
+24,table,What was Wipro's rent expense on short-term leases for the year ended March 31 2026 in ₹ million?,11
+25,multi,By how many ₹ million did Wipro's net carrying value of right-of-use assets increase from March 2025 to March 2026?,999
+26,text,How many patents did HCLTech file and how many were granted in FY26?,1
+27,text,What was HCLSoftware's annual recurring revenue (ARR) in FY26 according to HCLTech's MD&A?,1
+28,text,What was HCLSoftware's revenue in FY26 in US dollars according to HCLTech's MD&A?,1
+29,text,How many directors were on HCLTech's Board as on March 31 2026 and how many of them were women?,6
+30,text,What was the total amount of interim dividends HCLTech paid during FY 2025-26 in crore?,1
+31,text,What was Infosys's total revenue in fiscal 2025 in crore?,2
+32,text,What was Infosys's operating margin in fiscal 2025?,2
+33,text,What was Infosys's free cash flow for fiscal 2025 in crore?,999
+34,text,What was Infosys's large deal TCV in fiscal 2025 in US$ billion?,999
+35,text,What was Infosys's basic earnings per share in fiscal 2025 in rupees?,1
+36,text,How many employees did Infosys have on a consolidated basis as of March 31 2025?,7
+37,text,In how many countries and locations does Infosys have a presence as on March 31 2025?,999
+38,text,What final dividend per share did Infosys's Board recommend for fiscal 2025 in rupees?,2
+39,text,What was Infosys's total voluntary attrition rate for permanent employees in fiscal 2025?,999
+40,text,What was Infosys's total revenue in fiscal 2026 in crore?,2
+41,text,What was Infosys's adjusted operating margin in fiscal 2026?,3
+42,text,What was Infosys's free cash flow for fiscal 2026 in crore?,999
+43,text,What was Infosys's large deal TCV in fiscal 2026 in US$ billion?,999
+44,text,What was Infosys's basic earnings per share in fiscal 2026 in rupees?,1
+45,text,How many employees did Infosys have on a consolidated basis as of March 31 2026?,3
+46,text,In how many countries and locations does Infosys have a presence as on March 31 2026?,999
+47,text,What final dividend per share did Infosys's Board recommend for fiscal 2026 in rupees?,1
+48,text,What was Infosys's voluntary attrition rate for permanent employees in fiscal 2026?,999
+49,text,What was Infosys's net profit attributable to owners of the Company in fiscal 2026 in crore?,15
+50,text,What was Infosys's return on equity in fiscal 2026?,6
+51,text,What was Infosys's consolidated reported operating margin in fiscal 2026?,999
