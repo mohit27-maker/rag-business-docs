@@ -8,7 +8,11 @@ Chat app that answers only from 6 annual reports (Infosys FY25/FY26, TCS, Wipro,
 Stack: Python, pypdf, sentence-transformers, FAISS, BM25, Groq (gpt-oss-120b), Streamlit.
 
 ## Evaluation (57 hand-written questions)
-[paste the 4-row table above]
+Run           	Setup	                                   Correct
+1             	Embeddings, top-4	                       23/57 (40%)
+2              	+ company/year filter	                   29/57 (51%)
+3	              + keyword search (BM25), top-6	         39/57 (68%)
+4	              + stricter prompt	                       38/57 (67%), traps 7/7
 
 ## Top findings
 1. Embeddings alone found the right page for only about 20% of questions; table pages rank low.
